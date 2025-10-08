@@ -1,0 +1,106 @@
+@media (max-width: 1024px) {
+  .form-container {
+    flex-direction: column;
+    padding: 10px;
+    height: auto;
+  }
+
+  .left-panel, .right-panel {
+    width: 100%;
+    height: auto;
+    border-radius: 20px;
+    padding: 30px 20px;
+  }
+
+  .left-panel {
+    margin-bottom: 20px;
+    text-align: center;
+  }
+
+  .logo1 {
+    width: 150px;
+    margin: 0 auto 20px;
+  }
+
+  .description p {
+    font-size: 22px;
+    line-height: 1.4;
+  }
+
+  .signup-form input {
+    width: 100%;
+    padding: 15px 10px;
+    font-size: 14px;
+  }
+
+  .signup-form button {
+    width: 100%;
+    padding: 15px;
+    font-size: 20px;
+    height: auto;
+  }
+
+  .right-panel h2 {
+    font-size: 22px;
+  }
+
+  .login-text {
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 600px) {
+  .form-container {
+    padding: 10px 5px;
+  }
+
+  .left-panel {
+    padding: 20px 15px;
+  }
+
+  .description p {
+    font-size: 18px;
+  }
+
+  .signup-form input {
+    padding: 12px 8px;
+    font-size: 14px;
+  }
+
+  .signup-form button {
+    font-size: 18px;
+    padding: 12px;
+  }
+
+  .right-panel {
+    padding: 25px 15px;
+  }
+
+  .right-panel h2 {
+    font-size: 20px;
+  }
+
+  .login-text {
+    font-size: 11px;
+  }
+}
+
+@media (max-width: 400px) {
+  .description p {
+    font-size: 16px;
+  }
+
+  .signup-form input {
+    font-size: 12px;
+    padding: 10px 8px;
+  }
+
+  .signup-form button {
+    font-size: 16px;
+    padding: 10px;
+  }
+
+  .right-panel h2 {
+    font-size: 18px;
+  }
+}

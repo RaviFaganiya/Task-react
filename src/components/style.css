@@ -1,0 +1,112 @@
+.form-container {
+  display: flex;
+  height: 100vh;
+  font-family: 'Arial', sans-serif;
+  background: url('./images/Background.png') no-repeat center center/cover;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.left-panel {
+  width: 20%;
+  height: 91%;
+  background: rgba(12, 74, 62, 0.95); 
+  color: #f5f0e1;
+  padding: 50px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;  
+  border-top-left-radius: 30px;
+  border-bottom-left-radius: 30px;
+}
+
+.logo1{
+  width: 200px;   /* 👈 apne hisab se adjust karo */
+  height: auto;
+  margin: 0;
+}
+
+
+.description p {
+  font-size: 30px;
+  font-weight: bold;
+  margin: 0;
+}
+
+
+.right-panel {
+  
+  width: 40%;
+  height: 90%;
+  background: rgba(255, 255, 255, 0.95);
+  padding: 60px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  border-top-right-radius: 30px;
+  border-bottom-right-radius: 30px;
+  position: relative;
+}
+
+.right-panel h2 {
+  font-size: 28px;
+  margin: 0;
+  font-weight: bold;
+  color: #222;
+}
+
+.signup-form {
+  display: flex;
+  gap: 15px;
+  flex-direction: column;
+  margin-top: 40px;
+}
+
+.signup-form input {
+  margin-bottom: 25px;
+  padding: 20px 10px;
+  font-size: 16px;
+  border: none;
+  border-bottom: 1px solid #333;
+  outline: none;
+  width: 400px;
+}
+
+.signup-form input::placeholder {
+  color: black;
+  font-weight: 600;
+}
+
+.signup-form button {
+  background: #00c783;
+  color: #fff;
+  padding: 10px 30px;
+  font-size: 25px;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  margin-top: 20px;
+  transition: 0.3s;
+  width: 400px;
+  height: 70px;
+}
+
+.signup-form button:hover {
+  background: #00a66c;
+}
+
+.login-text {
+  margin-top: 20px;
+  font-size: 14px;
+  color: #666;
+   bottom: 20px; 
+  left: 10px; 
+  
+}
+
+.login-text a {
+  color: #00c783;
+  font-size: 0.8rem;
+  position: absolute;
+}
